@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+background-color: aliceblue;
+font-family: sans-serif;
+}
+
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 40px;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+background-color: white;
+box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+z-index: 1000;
+}
+
+.logo {
+font-family: cursive;
+font-size: 28px;
+}
+
+.btn button {
+background-color: white;
+border: 2px solid skyblue;
+border-radius: 20px;
+cursor: pointer;
+padding: 10px 20px;
+margin-left: 10px;
+font-size: 16px;
+transition: all 0.3s ease;
+}
+
+.btn button:hover {
+background-color: skyblue;
+color: white;
+}
+
+.intro {
+font-family: cursive;
+background-color: aliceblue;
+padding-top: 140px;
+text-align: center;
+padding-bottom: 60px;
+}
+
+.search input {
+width: 90%;
+max-width: 400px;
+padding: 12px 20px;
+border: none;
+border-radius: 25px;
+font-size: 16px;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+margin-top: 20px;
+}
+
+.categories,
+.products-section {
+background-color: #f5fbff;
+padding: 60px 20px;
+text-align: center;
+}
+
+.categories-title {
+font-family: cursive;
+font-size: 32px;
+font-weight: bold;
+margin-bottom: 40px;
+}
+
+.category-list {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 30px;
+max-width: 1000px;
+margin: 0 auto;
+}
+
+.category-card {
+background-color: white;
+padding: 20px;
+border-radius: 20px;
+box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s ease;
+}
+
+.category-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.category-card img {
+margin-bottom: 10px;
+}
+
+.category-card h3 {
+font-size: 18px;
+margin: 10px 0 5px;
+}
+
+.category-card p {
+color: #333;
+margin-bottom: 10px;
+}
+
+.add-to-cart {
+background-color: skyblue;
+color: white;
+border: none;
+border-radius: 15px;
+padding: 8px 16px;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+
+.add-to-cart:hover {
+background-color: deepskyblue;
+}
+
+body.dark {
+background-color: #121212;
+color: #f5f5f5;
+}
+
+body.dark .header {
+background-color: #1e1e1e;
+box-shadow: 0 2px 5px rgba(255,255,255,0.1);
+}
+
+body.dark .logo {
+color: white;
+}
+
+body.dark .btn button {
+background-color: transparent;
+border: 2px solid #888;
+color: #ddd;
+}
+
+body.dark .btn button:hover {
+background-color: #444;
+color: #fff;
+}
+
+body.dark .intro {
+background-color: #121212;
+}
+
+body.dark .search input {
+background-color: #222;
+color: #f5f5f5;
+}
+
+body.dark .categories,
+body.dark .products-section {
+background-color: #1a1a1a;
+}
+
+body.dark .category-card {
+background-color: #222;
+color: #fff;
+box-shadow: 0 5px 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark .category-card:hover {
+box-shadow: 0 8px 16px rgba(255, 255, 255, 0.15);
+}
+
+body.dark .add-to-cart {
+background-color: #555;
+color: #fff;
+}
+
+body.dark .add-to-cart:hover {
+background-color: #888;
+}
+
+.dark-mode-btn {
+margin-left: 15px;
+font-size: 20px;
+background: none;
+border: none;
+cursor: pointer;
+color: inherit;
+}
+
+/* Cart Preview Styling */
+.cart-preview {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.cart-preview h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.cart-preview ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.cart-preview li {
+  margin-bottom: 10px;
+}
+
+.cart-preview .cart-total {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.cart-preview button {
+  background-color: skyblue;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.cart-preview button:hover {
+  background-color: #3498db;
+}
+
+/* Cart Icon */
+.cart-icon {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  position: relative;
+}
+
+.cart-icon span {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
